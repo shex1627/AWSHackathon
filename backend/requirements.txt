@@ -1,0 +1,31 @@
+# Core
+fastapi==0.115.*
+uvicorn[standard]==0.34.*
+pydantic==2.*
+pydantic-settings==2.*
+python-dotenv==1.*
+
+# AWS / AI
+boto3==1.*
+strands-agents==0.*
+strands-agents-tools==0.*
+
+# Neo4j
+neo4j==5.*
+
+# HTTP
+httpx==0.28.*
+aiohttp==3.*
+
+# YouTube
+google-api-python-client==2.*
+
+# Observability
+ddtrace==2.*
+
+# Audio storage
+python-multipart==0.*
+
+# Dev
+pytest==8.*
+pytest-asyncio==0.*
