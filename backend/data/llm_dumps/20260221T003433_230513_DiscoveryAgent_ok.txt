@@ -1,0 +1,165 @@
+AGENT: DiscoveryAgent
+TIMESTAMP: 20260221T003433_230513
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Learning interest: "fly fishing"
+
+Relevant YouTube videos found (use these as resource references):
+- How to Cast a Fly Rod for Beginners (5 Fly Casting Tips That Will Help!) (FlyFishDan ) — 8:38
+- Learn to Fly Fish in One Video — A Complete Beginner's Journey! (Ventures Fly Co. ) — 24:21
+- A fly casting crash course! Watch the full video below! #flyfishing  #flyfishingtactics (Tom's Outdoors Fly Fishing) — 0:47
+- ORVIS - Fly Casting Lessons - The Basic Fly Cast (The Orvis Company) — 4:55
+- Fly Fishing Gear Basics - How to Get Started in Fly Fishing (FlyFishDan ) — 4:46
+
+Generate the concept subgraph as specified. Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "concepts": [
+    {
+      "name": "Fly Casting Technique",
+      "description": "Fundamental skill of accurately casting a fly fishing line",
+      "difficulty": 3,
+      "domain": "Fly Fishing",
+      "domain_color": "#2E8B57"
+    },
+    {
+      "name": "Fly Rod Selection",
+      "description": "Choosing the right rod based on fishing environment and target species",
+      "difficulty": 2,
+      "domain": "Fly Fishing",
+      "domain_color": "#2E8B57"
+    },
+    {
+      "name": "Fly Line Types",
+      "description": "Understanding different fly fishing line weights and characteristics",
+      "difficulty": 4,
+      "domain": "Fly Fishing",
+      "domain_color": "#2E8B57"
+    },
+    {
+      "name": "Fly Tying",
+      "description": "Creating artificial flies to attract fish",
+      "difficulty": 5,
+      "domain": "Fly Fishing",
+      "domain_color": "#2E8B57"
+    },
+    {
+      "name": "Stream Ecology",
+      "description": "Understanding river environments and fish habitats",
+      "difficulty": 6,
+      "domain": "Ecology",
+      "domain_color": "#008080"
+    },
+    {
+      "name": "Knot Tying",
+      "description": "Essential knots for connecting line, leader, and flies",
+      "difficulty": 3,
+      "domain": "Fly Fishing",
+      "domain_color": "#2E8B57"
+    },
+    {
+      "name": "Fish Species Identification",
+      "description": "Recognizing different fish species in fly fishing environments",
+      "difficulty": 4,
+      "domain": "Ichthyology",
+      "domain_color": "#4169E1"
+    },
+    {
+      "name": "Casting Mechanics",
+      "description": "Precise body and arm movements for effective fly casting",
+      "difficulty": 3,
+      "domain": "Fly Fishing",
+      "domain_color": "#2E8B57"
+    },
+    {
+      "name": "Fly Selection",
+      "description": "Choosing the right fly based on local insects and fish behavior",
+      "difficulty": 5,
+      "domain": "Fly Fishing",
+      "domain_color": "#2E8B57"
+    },
+    {
+      "name": "Fishing Ethics",
+      "description": "Conservation and responsible fishing practices",
+      "difficulty": 2,
+      "domain": "Environmental Ethics",
+      "domain_color": "#228B22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Casting Mechanics",
+      "target": "Fly Casting Technique",
+      "type": "PREREQUISITE",
+      "strength": 0.9
+    },
+    {
+      "source": "Fly Rod Selection",
+      "target": "Casting Mechanics",
+      "type": "RELATED_TO",
+      "strength": 0.7
+    },
+    {
+      "source": "Fly Line Types",
+      "target": "Fly Rod Selection",
+      "type": "PREREQUISITE",
+      "strength": 0.8
+    },
+    {
+      "source": "Knot Tying",
+      "target": "Fly Line Types",
+      "type": "RELATED_TO",
+      "strength": 0.6
+    },
+    {
+      "source": "Fly Selection",
+      "target": "Stream Ecology",
+      "type": "BRIDGES",
+      "strength": 0.5
+    },
+    {
+      "source": "Fish Species Identification",
+      "target": "Fly Selection",
+      "type": "PREREQUISITE",
+      "strength": 0.7
+    }
+  ],
+  "resources": [
+    {
+      "title": "How to Cast a Fly Rod for Beginners",
+      "type": "video",
+      "url": "https://youtube.com/watch?v=example",
+      "duration_minutes": 9,
+      "concept_name": "Fly Casting Technique",
+      "image_url": null
+    },
+    {
+      "title": "Learn to Fly Fish in One Video",
+      "type": "video",
+      "url": "https://youtube.com/watch?v=example",
+      "duration_minutes": 25,
+      "concept_name": "Casting Mechanics",
+      "image_url": null
+    },
+    {
+      "title": "Fly Fishing Gear Basics",
+      "type": "video",
+      "url": "https://youtube.com/watch?v=example",
+      "duration_minutes": 5,
+      "concept_name": "Fly Rod Selection",
+      "image_url": null
+    },
+    {
+      "title": "ORVIS - Fly Casting Lessons",
+      "type": "video",
+      "url": "https://youtube.com/watch?v=example",
+      "duration_minutes": 5,
+      "concept_name": "Casting Mechanics",
+      "image_url": null
+    }
+  ]
+}

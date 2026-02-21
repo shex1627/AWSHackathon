@@ -1,0 +1,104 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003525_327873
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Fly Line Types**
+Domain: Fly Fishing
+Description: Understanding different fly fishing line weights and characteristics
+Difficulty: 4/10
+Suggested format: article
+
+Target duration: ~7 minutes (~1050 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Understanding Fly Line Types: A Comprehensive Guide
+
+## Introduction to Fly Lines
+Fly fishing lines are the critical connection between an angler and their target fish. Unlike traditional fishing lines, fly lines are specifically designed to cast lightweight flies using the line's weight and momentum.
+
+## Line Weight Classification
+Fly lines are classified on a numerical scale from 1-14, with lower numbers representing lighter lines and higher numbers indicating heavier lines:
+
+| Line Weight | Typical Usage | Target Fish |
+|------------|--------------|-------------|
+| 1-3 | Ultra-light trout streams | Small trout, panfish |
+| 4-6 | Medium streams, small rivers | Trout, smaller bass |
+| 7-9 | Large rivers, saltwater | Salmon, larger bass, sea trout |
+| 10-14 | Offshore, large species | Tarpon, marlin, large saltwater species |
+
+## Key Line Types
+
+### 1. Floating Lines
+- Stays on water surface
+- Best for dry fly fishing
+- Most versatile line type
+- Ideal for beginners
+
+### 2. Sinking Lines
+- Designed to descend underwater
+- Multiple sink rates available
+- Used for reaching deeper fish
+- Categorized by sink speed:
+  * Slow sink: 1-2 inches/second
+  * Medium sink: 2-4 inches/second
+  * Fast sink: 4-6 inches/second
+
+### 3. Weight Forward (WF) Lines
+- Most popular design
+- Heavier front section for easier casting
+- Allows longer, more precise casts
+- Excellent for beginners and intermediate anglers
+
+### 4. Double Taper (DT) Lines
+- Symmetrical design
+- Can be reversed when one end wears out
+- More delicate presentations
+- Better for precision casting on smaller waters
+
+## Practical Considerations
+When selecting a fly line, consider:
+- Local fishing environment
+- Target fish species
+- Your casting skill level
+- Rod compatibility
+
+## Pro Tips
+- Match line weight to rod weight for optimal performance
+- Inspect lines regularly for wear and damage
+- Clean and condition lines to extend their lifespan
+- Practice different casting techniques with various line types
+
+## Common Mistakes to Avoid
+- Using a line too heavy or light for your rod
+- Neglecting line maintenance
+- Not matching line to fishing conditions
+- Overlooking the importance of line taper
+
+## Conclusion
+Understanding fly line types is crucial for successful fly fishing. Each line type offers unique advantages for different fishing scenarios.
+
+## Key Takeaways
+1. Fly lines are classified by weight and designed for specific fishing conditions
+2. Line type impacts casting distance, precision, and fishing effectiveness
+3. Matching line to rod, environment, and target fish is essential
+4. Different line types (floating, sinking) serve distinct fishing purposes
+5. Regular maintenance extends line performance and longevity",
+  "format": "article",
+  "image_urls": [
+    "https://example.com/fly-line-types.jpg",
+    "https://example.com/line-weight-chart.png"
+  ],
+  "key_concepts": [
+    "Line Weight Classification",
+    "Floating vs Sinking Lines",
+    "Weight Forward Design",
+    "Line Maintenance",
+    "Casting Performance"
+  ]
+}

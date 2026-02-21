@@ -1,0 +1,89 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003539_769741
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Fly Rod Selection**
+Domain: Fly Fishing
+Description: Choosing the right rod based on fishing environment and target species
+Difficulty: 2/10
+Suggested format: article
+
+Target duration: ~5 minutes (~750 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Fly Rod Selection: Finding Your Perfect Fishing Companion
+
+## Understanding Rod Basics
+
+Selecting the right fly rod is crucial for a successful fishing experience. Just like choosing the right tool for a job, your fly rod needs to match your specific fishing environment and target species.
+
+### Key Factors in Rod Selection
+
+1. **Rod Length**
+   - Short rods (7-8 ft): Perfect for small streams and tight spaces
+   - Medium rods (8-9 ft): Versatile for most fishing scenarios
+   - Long rods (9-10 ft): Ideal for larger rivers and casting distance
+
+2. **Rod Weight**
+   - Lighter weights (2-4 wt): Delicate presentations, small streams, tiny fish
+   - Medium weights (5-6 wt): All-purpose, trout fishing, general freshwater
+   - Heavier weights (7-10 wt): Larger fish, saltwater, windy conditions
+
+## Matching Rod to Environment
+
+### Stream Fishing
+- Narrow, wooded streams: Choose shorter, more flexible rods
+- Open rivers: Select longer rods with better casting range
+
+### Target Species Considerations
+- Trout: 4-6 weight rod recommended
+- Salmon: 7-8 weight rod
+- Saltwater species: 8-10 weight rod
+
+## Pro Tips for Selection
+
+- **Test before buying**: If possible, handle the rod in a store
+- Consider your skill level
+- Think about primary fishing locations
+- Budget matters, but don't compromise on quality
+
+## Example Scenarios
+
+🎣 **Mountain Stream Trout Fishing**
+- Rod: 8'6\" 4-weight
+- Characteristics: Lightweight, responsive, perfect for small streams
+
+🌊 **Coastal Saltwater Fishing**
+- Rod: 9' 8-weight
+- Characteristics: Sturdy, long-range casting, handles larger fish
+
+## Common Mistakes to Avoid
+- Buying the cheapest rod
+- Ignoring your specific fishing needs
+- Overlooking rod flexibility and action
+
+## Key Takeaways
+- Rod length and weight are critical selection factors
+- Match your rod to your fishing environment
+- Consider target species when choosing
+- Quality matters more than price
+- Personal comfort and feel are essential",
+  "format": "article",
+  "image_urls": [
+    "https://example.com/fly-rod-types.jpg",
+    "https://example.com/rod-length-comparison.jpg"
+  ],
+  "key_concepts": [
+    "Rod Length",
+    "Rod Weight",
+    "Fishing Environment",
+    "Target Species",
+    "Rod Action"
+  ]
+}

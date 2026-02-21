@@ -1,0 +1,87 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003748_176461
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Knot Tying**
+Domain: Fly Fishing
+Description: Essential knots for connecting line, leader, and flies
+Difficulty: 3/10
+Suggested format: article
+
+Target duration: ~5 minutes (~750 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Essential Knot Tying for Fly Fishing
+
+## Introduction to Fly Fishing Knots
+Knot tying is a fundamental skill for any fly fisher. Just like a carpenter needs precise tools, an angler requires strong, reliable knots to connect different parts of their fishing setup. These knots are the critical link between you and the fish.
+
+## Three Essential Knots Every Fly Fisher Must Know
+
+### 1. Improved Clinch Knot
+The bread and butter of fly fishing knots, perfect for attaching flies to tippet or leader.
+
+**Steps:**
+1. Thread line through fly hook eye
+2. Wrap line around itself 5-7 times
+3. Pass tag end through first loop near hook eye
+4. Pull both ends to tighten
+5. Trim excess line
+
+**Pro Tip**: Moisten the knot with saliva before final tightening to reduce friction and prevent line weakening.
+
+### 2. Surgeon's Knot
+Ideal for connecting two lines of similar or different diameters, like attaching leader to tippet.
+
+**Steps:**
+1. Overlap line ends by 6 inches
+2. Treat both lines as one and tie a simple overhand knot
+3. Pass both tag ends through the loop again
+4. Wet and pull tight
+5. Trim excess lines
+
+### 3. Nail Knot
+Used for attaching backing to fly line or fly line to leader - a more advanced technique.
+
+**Steps:**
+1. Use a nail or thin tube as guide
+2. Lay fly line and leader parallel
+3. Wrap leader around both lines 5-6 times
+4. Pass end through loops
+5. Remove nail/tube
+6. Pull to tighten
+
+## Common Mistakes to Avoid
+- Not moistening knots before tightening
+- Leaving too much or too little tag end
+- Twisting lines during knot formation
+- Failing to fully seat the knot
+
+## Practice Makes Perfect
+Like any skill, knot tying improves with practice. Keep a piece of line and practice these knots until they become muscle memory.
+
+## Key Takeaways
+- Mastering three core knots dramatically improves fly fishing success
+- Always moisten knots before final tightening
+- Practice creates confidence and reliability
+- Each knot serves a specific purpose in your fishing setup
+- Proper knot tying prevents lost fish and equipment",
+  "format": "article",
+  "image_urls": [
+    "https://example.com/improved-clinch-knot.jpg",
+    "https://example.com/surgeons-knot-diagram.jpg",
+    "https://example.com/nail-knot-technique.jpg"
+  ],
+  "key_concepts": [
+    "Improved Clinch Knot",
+    "Surgeon's Knot", 
+    "Nail Knot",
+    "Line Connection Techniques"
+  ]
+}

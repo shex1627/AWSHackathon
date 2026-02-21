@@ -2,10 +2,14 @@
 
 from __future__ import annotations
 
+import asyncio
 import json
 import logging
+import os
 import re
 from abc import ABC, abstractmethod
+from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any
 
 import boto3
@@ -13,6 +17,35 @@ import boto3
 from app.core.config import get_settings
 
 logger = logging.getLogger(__name__)
+
+_DUMP_DIR = Path(__file__).resolve().parents[2] / "data" / "llm_dumps"
+_DUMP_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def _dump_raw(agent_name: str, prompt: str, raw_output: str, error: str | None = None) -> None:
+    """Write raw LLM prompt+output to a timestamped file for debugging."""
+    ts = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%f")
+    tag = "error" if error else "ok"
+    filename = f"{ts}_{agent_name}_{tag}.txt"
+    path = _DUMP_DIR / filename
+    sep = "=" * 72
+    parts = [
+        f"AGENT: {agent_name}",
+        f"TIMESTAMP: {ts}",
+        f"STATUS: {tag}",
+        sep,
+        "PROMPT:",
+        sep,
+        prompt,
+        sep,
+        "RAW LLM OUTPUT:",
+        sep,
+        raw_output,
+    ]
+    if error:
+        parts += [sep, "PARSE ERROR:", sep, error]
+    path.write_text("\n".join(parts), encoding="utf-8")
+    logger.debug("Dumped raw LLM output to %s", path)
 
 
 class BaseAgent(ABC):
@@ -26,10 +59,13 @@ class BaseAgent(ABC):
         self.system_prompt = system_prompt
         settings = get_settings()
         self._model_id = settings.bedrock_model_id
-        self._client = boto3.client(
-            "bedrock-runtime",
-            region_name=settings.aws_default_region,
-        )
+        client_kwargs = {"region_name": settings.aws_default_region}
+        if settings.aws_access_key_id:
+            client_kwargs["aws_access_key_id"] = settings.aws_access_key_id
+            client_kwargs["aws_secret_access_key"] = settings.aws_secret_access_key
+        if settings.aws_session_token:
+            client_kwargs["aws_session_token"] = settings.aws_session_token
+        self._client = boto3.client("bedrock-runtime", **client_kwargs)
 
     # ------------------------------------------------------------------
     # Abstract interface
@@ -80,7 +116,7 @@ class BaseAgent(ABC):
         # Try fenced code block first
         fence_match = re.search(r"```(?:json)?\s*\n?(.*?)```", raw_text, re.DOTALL)
         if fence_match:
-            return json.loads(fence_match.group(1).strip())
+            return json.loads(fence_match.group(1).strip(), strict=False)
 
         # Try to find the outermost { ... } or [ ... ]
         for open_char, close_char in [("{", "}"), ("[", "]")]:
@@ -90,10 +126,10 @@ class BaseAgent(ABC):
             # Walk backwards from end to find the matching close
             end = raw_text.rfind(close_char)
             if end > start:
-                return json.loads(raw_text[start : end + 1])
+                return json.loads(raw_text[start : end + 1], strict=False)
 
         # Last resort – try the whole string
-        return json.loads(raw_text.strip())
+        return json.loads(raw_text.strip(), strict=False)
 
     # ------------------------------------------------------------------
     # Validation
@@ -126,7 +162,10 @@ class BaseAgent(ABC):
         last_error: Exception | None = None
         prompt = user_prompt
 
+        agent_name = self.__class__.__name__
+
         for attempt in range(1 + max_retries):
+            raw = ""
             try:
                 raw = self._call_llm(prompt, max_tokens=max_tokens, temperature=temperature)
                 data = self._parse_json(raw)
@@ -135,9 +174,11 @@ class BaseAgent(ABC):
                     missing = [f for f in required_fields if f not in data]
                     raise ValueError(f"Missing required fields: {missing}")
 
+                _dump_raw(agent_name, prompt, raw)
                 return data  # type: ignore[return-value]
 
             except (json.JSONDecodeError, ValueError) as exc:
+                _dump_raw(agent_name, prompt, raw, error=str(exc))
                 last_error = exc
                 logger.warning(
                     "Attempt %d/%d failed: %s",
@@ -156,4 +197,22 @@ class BaseAgent(ABC):
 
         raise RuntimeError(
             f"Failed after {1 + max_retries} attempts. Last error: {last_error}"
+        )
+
+    async def _acall_with_retry(
+        self,
+        user_prompt: str,
+        required_fields: list[str],
+        max_tokens: int = 4096,
+        temperature: float = 0.7,
+        max_retries: int = 2,
+    ) -> dict:
+        """Async wrapper — runs _call_with_retry in a thread so it doesn't block the event loop."""
+        return await asyncio.to_thread(
+            self._call_with_retry,
+            user_prompt,
+            required_fields,
+            max_tokens,
+            temperature,
+            max_retries,
         )

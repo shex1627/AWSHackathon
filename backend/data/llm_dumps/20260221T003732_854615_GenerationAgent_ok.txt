@@ -1,0 +1,122 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003732_854615
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Fish Species Identification**
+Domain: Fly Fishing
+Description: Recognizing different fish species in fly fishing environments
+Difficulty: 4/10
+Suggested format: guide
+
+Target duration: ~7 minutes (~1050 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Fish Species Identification for Fly Fishing: A Comprehensive Guide
+
+## Introduction to Fish Species Recognition
+
+Successful fly fishing isn't just about technique—it's about understanding the aquatic environment and the fish that inhabit it. Identifying fish species is a critical skill that helps anglers:
+- Select the right flies
+- Follow local fishing regulations
+- Practice responsible catch-and-release
+
+### Key Identification Characteristics
+
+When identifying fish species, focus on these primary visual markers:
+
+1. **Body Shape**
+   - Trout: Streamlined, torpedo-like profile
+   - Bass: More robust, wider body
+   - Salmon: Muscular, slightly compressed sides
+
+2. **Fin Configurations**
+   - Salmonids (Trout/Salmon): Adipose fin behind dorsal
+   - Bass: Large, distinct dorsal fin
+   - Panfish: Smaller, more rounded fins
+
+3. **Color Patterns**
+   - Rainbow Trout: Distinctive pink lateral stripe
+   - Brown Trout: Dark spots on lighter background
+   - Brook Trout: Vermiculated patterns, vibrant colors
+
+## Regional Identification Strategies
+
+### Western Rivers (North America)
+- **Rainbow Trout**: Silver-pink sides, black spots
+- **Cutthroat Trout**: Red throat patch, olive-green back
+- **Brown Trout**: Golden-brown coloration
+
+### Eastern Streams
+- **Brook Trout**: Dark green with red/orange spots
+- **Smallmouth Bass**: Bronze-brown, vertical bars
+- **Largemouth Bass**: Darker green, horizontal lateral line
+
+## Practical Identification Techniques
+
+### Visual Assessment
+- Observe fish in clear water or when landed
+- Use polarized sunglasses to reduce glare
+- Take mental notes of distinctive markings
+
+### Measurement and Detail Observation
+- Measure total length
+- Note fin shapes and placement
+- Examine scale patterns
+- Check coloration in different light conditions
+
+## Common Misidentification Risks
+
+⚠️ Be aware of similar-looking species:
+- Rainbow vs. Cutthroat Trout
+- Smallmouth vs. Largemouth Bass
+- Different salmon species
+
+### Recommended Field Tools
+- Waterproof fish identification guide
+- Smartphone with species identification app
+- Measuring tape
+- Notebook for recording observations
+
+## Ethical Considerations
+
+When identifying fish:
+- Minimize handling time
+- Use barbless hooks
+- Practice catch-and-release when appropriate
+- Respect local fishing regulations
+
+## Pro Tips for Accurate Identification
+
+1. Take clear, quick photos
+2. Learn regional fish populations
+3. Practice pattern recognition
+4. Consult local fishing experts
+5. Invest in quality field guides
+
+## Key Takeaways
+
+- Fish species identification requires careful observation of body shape, fins, and coloration
+- Different regions have unique fish populations
+- Ethical handling is crucial during identification
+- Continuous learning improves recognition skills
+- Tools and technology can assist in accurate identification",
+  "format": "guide",
+  "image_urls": [
+    "https://example.com/trout-identification.jpg",
+    "https://example.com/fish-fin-types.jpg",
+    "https://example.com/regional-fish-map.jpg"
+  ],
+  "key_concepts": [
+    "Fish body characteristics",
+    "Regional fish species",
+    "Identification techniques",
+    "Ethical fish handling",
+    "Visual recognition markers"
+  ]
+}

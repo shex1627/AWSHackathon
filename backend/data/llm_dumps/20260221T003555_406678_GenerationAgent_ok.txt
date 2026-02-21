@@ -1,0 +1,89 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003555_406678
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Stream Ecology**
+Domain: Fly Fishing
+Description: Understanding river environments and fish habitats
+Difficulty: 6/10
+Suggested format: article
+
+Target duration: ~7 minutes (~1050 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Stream Ecology: The Living River System for Fly Fishing
+
+## Understanding the River's Complex Ecosystem
+
+Stream ecology is the intricate web of life that exists within flowing water environments, a critical knowledge base for any serious fly fisher. Unlike static environments, streams are dynamic systems where every element is interconnected and constantly changing.
+
+### Key Components of Stream Ecology
+
+#### 1. Water Flow Dynamics
+Rivers aren't just water moving in one direction - they're complex systems with multiple current speeds and zones:
+- **Fast Riffles**: High-oxygen areas where insects thrive
+- **Slow Pools**: Deeper areas where larger fish rest
+- **Transitional Zones**: Where different current speeds meet, creating prime feeding locations
+
+#### 2. Aquatic Habitat Zones
+Streams have distinct microhabitats that support different life forms:
+- **Undercut Banks**: Shelter for trout and larger predatory fish
+- **Gravel Bottoms**: Critical spawning grounds for salmonids
+- **Woody Debris**: Natural structures providing protection and food collection points
+
+### Biological Interactions
+
+#### Macroinvertebrate Food Web
+The foundation of stream ecology is the tiny creatures that form the base of the food chain:
+- **Mayfly Larvae**: Primary food source for trout
+- **Stoneflies**: Indicate high water quality
+- **Caddisflies**: Create complex underwater structures
+
+### Environmental Factors Influencing Stream Health
+
+1. **Water Temperature**: Directly impacts fish metabolism and insect activity
+2. **Dissolved Oxygen Levels**: Critical for aquatic life survival
+3. **Mineral Composition**: Influences insect and plant growth
+4. **Seasonal Changes**: Trigger migration and feeding patterns
+
+### Practical Implications for Fly Fishing
+
+Understanding stream ecology transforms fishing from mere catching to intelligent interaction:
+- Select flies matching current insect activity
+- Identify prime fish holding locations
+- Recognize environmental stress signals
+
+### Conservation Perspective
+
+Healthy streams require:
+- Minimal human interference
+- Maintaining natural flow patterns
+- Protecting riparian vegetation
+- Monitoring water quality
+
+## Key Takeaways
+- Streams are complex, living ecosystems
+- Multiple habitat zones support diverse life
+- Macroinvertebrates are the foundation of aquatic food webs
+- Environmental factors constantly influence stream dynamics
+- Fly fishing success depends on understanding these ecological interactions",
+
+  "format": "article",
+  "image_urls": [
+    "https://example.com/stream-ecology-diagram.jpg",
+    "https://example.com/river-habitat-zones.jpg"
+  ],
+  "key_concepts": [
+    "Stream Ecosystem",
+    "Aquatic Habitat Zones", 
+    "Macroinvertebrate Food Web",
+    "Environmental Factors",
+    "Fly Fishing Ecology"
+  ]
+}

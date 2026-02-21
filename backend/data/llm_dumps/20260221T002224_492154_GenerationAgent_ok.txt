@@ -1,0 +1,93 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T002224_492154
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Water Temperature**
+Domain: Coffee Science
+Description: Critical factor in extracting optimal flavor from instant coffee
+Difficulty: 4/10
+Suggested format: article
+
+Target duration: ~7 minutes (~1050 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Water Temperature: The Secret to Perfect Instant Coffee
+
+## Why Water Temperature Matters
+
+Water temperature is a critical yet often overlooked factor in brewing the perfect cup of instant coffee. Just like a skilled chef knows precise cooking temperatures, coffee enthusiasts understand that water temperature can dramatically transform your coffee's flavor profile.
+
+### The Science Behind Temperature
+
+When you dissolve instant coffee granules, water acts as a solvent, extracting complex flavor compounds. Different temperatures unlock different aspects of coffee's taste:
+
+| Temperature Range | Extraction Characteristics |
+|------------------|----------------------------|
+| 90-96°C (194-205°F) | Optimal flavor extraction |
+| Below 80°C (176°F)  | Weak, under-extracted taste |
+| Above 100°C (212°F) | Bitter, over-extracted coffee |
+
+## Practical Temperature Zones
+
+### Ideal Brewing Range: 90-96°C
+- Most professional baristas recommend this sweet spot
+- Allows balanced extraction of aromatic compounds
+- Preserves coffee's delicate flavor nuances
+
+### Common Mistakes to Avoid
+1. **Boiling Water**: Kills subtle flavor notes
+2. **Lukewarm Water**: Prevents full flavor release
+3. **Inconsistent Temperature**: Leads to unpredictable taste
+
+## Pro Tips for Perfect Temperature
+
+🌡️ **Quick Hack**: Let boiling water rest 30-60 seconds before brewing
+🔍 **Precision**: Use a kitchen thermometer for consistency
+☕ **Equipment**: Electric kettles with temperature control are ideal
+
+### Real-World Examples
+
+1. **Japanese Method**: Slightly cooler water (85-90°C) for lighter, more delicate instant coffees
+2. **Espresso Technique**: Higher temperature (93-96°C) for robust, intense instant coffee blends
+
+## Measuring Without a Thermometer
+
+If you don't have a precise thermometer, use these practical guidelines:
+- Boil water
+- Remove from heat
+- Count 30 seconds before pouring
+- Steam should be gentle, not violently rolling
+
+## Instant Coffee Temperature Experiment
+
+Try brewing the same instant coffee at different temperatures:
+- 75°C: Note the weak, flat taste
+- 90°C: Experience balanced flavor
+- 100°C: Detect increased bitterness
+
+## Key Takeaways
+
+1. Water temperature significantly impacts instant coffee flavor
+2. The optimal range is 90-96°C (194-205°F)
+3. Allow boiling water to rest briefly before brewing
+4. Consistent temperature leads to predictable taste
+5. Experiment to find your perfect brewing temperature",
+
+  "format": "article",
+  "image_urls": [
+    "https://example.com/coffee-temperature-chart.jpg",
+    "https://example.com/water-temperature-brewing.jpg"
+  ],
+  "key_concepts": [
+    "Water Temperature Range",
+    "Flavor Extraction",
+    "Brewing Technique",
+    "Coffee Science"
+  ]
+}

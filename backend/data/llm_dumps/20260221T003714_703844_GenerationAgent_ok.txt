@@ -1,0 +1,92 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003714_703844
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Casting Mechanics**
+Domain: Fly Fishing
+Description: Precise body and arm movements for effective fly casting
+Difficulty: 3/10
+Suggested format: article
+
+Target duration: ~5 minutes (~750 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Fly Fishing: Understanding Casting Mechanics
+
+## The Fundamentals of Fly Casting
+
+Fly casting is an art that transforms simple arm movements into a precise, elegant method of presenting a lightweight fly to fish. Unlike traditional fishing, fly casting requires a unique technique that uses the weight of the line, not the lure, to deliver your fly to the target.
+
+### The Basic Casting Motion
+
+At its core, fly casting is about creating a controlled energy transfer through your fishing rod. The fundamental motion involves two primary phases:
+
+1. **Back Cast**: 
+   - Smoothly lift the rod tip from the 10 o'clock to the 2 o'clock position
+   - Allow the line to extend behind you, forming a loop
+   - Pause briefly to let the line fully extend
+
+2. **Forward Cast**:
+   - Accelerate the rod forward from 2 o'clock to 10 o'clock
+   - Stop the rod abruptly to create line momentum
+   - Release the line toward your target
+
+### Key Technical Elements
+
+#### Rod Positioning
+- Keep your wrist relatively stiff
+- Use your forearm and shoulder for primary movement
+- Imagine your rod is like a second hand on a clock face, with precise stopping points
+
+#### Common Casting Errors to Avoid
+- **Overpowering**: Using too much force breaks the smooth energy transfer
+- **Inconsistent Timing**: The pause between back and forward cast is critical
+- **Poor Line Control**: The line should form a tight, narrow loop
+
+### Practical Examples
+
+**Scenario 1: Stream Fishing**
+When casting in a narrow stream with overhanging branches, you'll use a shorter, more controlled cast. Keep your rod tip lower and create a tighter loop to navigate obstacles.
+
+**Scenario 2: Open Water**
+In open lakes or wide rivers, you can use longer, more expansive casting motions to achieve greater distance.
+
+### Practice Drills
+
+1. **The Overhead Cast Drill**
+   - Practice in an open area without a hook
+   - Focus on smooth, consistent motion
+   - Use a target like a hula hoop or bucket to improve accuracy
+
+2. **Line Control Exercise**
+   - Practice letting out different lengths of line
+   - Learn to feel the rod's load and unload
+   - Develop muscle memory for various casting distances
+
+## Key Takeaways
+
+- Fly casting is about energy transfer, not brute force
+- Smooth, controlled motion is more important than power
+- Practice develops muscle memory and precision
+- The pause between back and forward cast is crucial
+- Adapt your technique to your fishing environment",
+
+  "format": "article",
+  "image_urls": [
+    "https://example.com/fly-casting-motion.jpg",
+    "https://example.com/rod-positioning.jpg"
+  ],
+  "key_concepts": [
+    "Energy Transfer",
+    "Back Cast and Forward Cast",
+    "Rod Control",
+    "Line Management",
+    "Casting Technique"
+  ]
+}

@@ -1,0 +1,116 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003658_819956
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Fly Selection**
+Domain: Fly Fishing
+Description: Choosing the right fly based on local insects and fish behavior
+Difficulty: 5/10
+Suggested format: article
+
+Target duration: ~7 minutes (~1050 words)
+
+Respond with ONLY the JSON object.
+
+Your previous response could not be parsed. Error: Expecting value: line 1 column 1 (char 0)
+Please respond with ONLY valid JSON containing these keys: ['content_md', 'format', 'image_urls', 'key_concepts']
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Fly Selection: The Art of Matching the Hatch in Fly Fishing
+
+## Understanding Fly Selection Basics
+
+Fly selection is a critical skill that separates novice and experienced fly fishers. Just like a chef carefully chooses ingredients, an angler must strategically select the right fly to entice fish. Your success depends on understanding the local ecosystem and mimicking the insects fish are currently feeding on.
+
+### The Principles of Matching the Hatch
+
+When we talk about 'matching the hatch', we're referring to selecting a fly that closely resembles the insects currently active in the fishing environment. This involves three key observations:
+
+1. **Insect Type**: Identify the specific species of insects present
+2. **Life Stage**: Determine whether you need an imitation of larvae, nymph, emerger, or adult insect
+3. **Size and Color**: Closely match the size and coloration of local insects
+
+## Key Factors in Fly Selection
+
+### Local Ecosystem Considerations
+- Water temperature
+- Season of the year
+- Local insect populations
+- Fish feeding patterns
+
+### Types of Flies
+
+#### Dry Flies
+- Float on water surface
+- Mimic adult insects
+- Best used when fish are feeding on surface
+
+#### Nymphs
+- Sink below water surface
+- Represent immature aquatic insects
+- Effective when fish are feeding underwater
+
+#### Streamers
+- Larger, more aggressive flies
+- Mimic small fish or larger prey
+- Used for predatory fish like trout or bass
+
+## Practical Selection Strategies
+
+### Example Scenarios
+
+**Mountain Stream Scenario**
+- Insects: Small mayflies and caddis
+- Recommended Fly: Size 16-18 elk hair caddis
+- Best Time: Late spring to early summer
+
+**Large River Scenario**
+- Insects: Larger stoneflies and terrestrials
+- Recommended Fly: Size 10-12 stimulator pattern
+- Best Time: Mid-summer
+
+**High Mountain Lake**
+- Insects: Midges and small aquatic invertebrates
+- Recommended Fly: Zebra midge or pheasant tail nymph
+- Best Time: Early morning or late evening
+
+## Pro Tips for Successful Fly Selection
+
+- Always carry a diverse fly box
+- Observe the water and local insect activity
+- Be willing to change flies frequently
+- Use a seine net to collect local insects for precise matching
+- Consider water clarity, light conditions, and fish behavior
+
+## Common Mistakes to Avoid
+
+- Using flies that are too large or too small
+- Ignoring local insect populations
+- Sticking to one fly pattern all day
+- Not adapting to changing conditions
+
+## Key Takeaways
+
+1. Successful fly selection requires careful observation of the local ecosystem
+2. Different fly types serve different purposes and fishing conditions
+3. Size, color, and life stage are crucial in matching the hatch
+4. Flexibility and willingness to experiment are essential skills
+5. Local knowledge trumps generic advice",
+
+  "format": "article",
+  "image_urls": [
+    "https://example.com/fly-fishing-selection.jpg",
+    "https://example.com/insect-hatch-comparison.jpg"
+  ],
+  "key_concepts": [
+    "Matching the Hatch",
+    "Fly Types",
+    "Ecosystem Observation",
+    "Insect Life Stages",
+    "Fly Selection Strategies"
+  ]
+}

@@ -1,0 +1,90 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003802_617802
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Fishing Ethics**
+Domain: Fly Fishing
+Description: Conservation and responsible fishing practices
+Difficulty: 2/10
+Suggested format: article
+
+Target duration: ~5 minutes (~750 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Fishing Ethics: Respecting Nature and Conservation in Fly Fishing
+
+## Why Fishing Ethics Matter
+
+Fly fishing isn't just a sport—it's a relationship with nature that demands respect, responsibility, and mindfulness. As anglers, we have a critical role in preserving the delicate ecosystems where fish live and thrive.
+
+### Key Principles of Responsible Fishing
+
+1. **Catch and Release Practices**
+   - Handle fish gently and minimize time out of water
+   - Use barbless hooks to reduce injury
+   - Wet your hands before touching fish to protect their protective slime coating
+   - Support fish horizontally and return them quickly to the water
+
+2. **Environmental Stewardship**
+   - Pack out ALL trash, including microfilament and line remnants
+   - Stay on designated trails to prevent bank erosion
+   - Avoid fishing in spawning areas during sensitive reproductive periods
+   - Respect wildlife habitats and local ecosystem boundaries
+
+### Understanding Impact
+
+Every action an angler takes can have significant consequences:
+- A single discarded fishing line can entangle wildlife for years
+- Trampling stream banks can destroy crucial insect and fish habitats
+- Overfishing can disrupt local fish populations
+
+## Ethical Equipment Choices
+
+- Choose sustainably produced fishing gear
+- Use lead-free weights and environmentally friendly lines
+- Select equipment appropriate to the specific fishing environment
+
+### Local Regulations and Respect
+
+- Always obtain proper fishing licenses
+- Follow local catch limits and size restrictions
+- Respect private property and indigenous fishing rights
+- Learn about local conservation efforts
+
+## Real-World Examples of Ethical Fishing
+
+1. **Yellowstone National Park**: Strict catch-and-release policies protect native cutthroat trout populations
+2. **Alaska's Salmon Streams**: Regulated fishing windows prevent overharvesting during critical migration periods
+3. **New Zealand's River Systems**: Mandatory cleaning of gear between fishing locations to prevent invasive species spread
+
+## Personal Responsibility
+
+Ethical fishing is about more than rules—it's about developing a deep respect for nature and understanding our role as temporary stewards of these incredible ecosystems.
+
+## Key Takeaways
+
+- Prioritize fish and habitat health over personal catch
+- Always leave the environment better than you found it
+- Continuous learning about local ecosystems is crucial
+- Ethical practices ensure sustainable fishing for future generations
+- Your individual actions make a meaningful difference",
+
+  "format": "article",
+  "image_urls": [
+    "https://example.com/fishing-ethics-conservation.jpg",
+    "https://example.com/catch-and-release-technique.jpg"
+  ],
+  "key_concepts": [
+    "Catch and Release",
+    "Environmental Conservation",
+    "Responsible Fishing Practices",
+    "Ecosystem Preservation",
+    "Wildlife Respect"
+  ]
+}

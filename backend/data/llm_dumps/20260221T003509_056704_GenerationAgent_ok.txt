@@ -1,0 +1,110 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003509_056704
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Fly Tying**
+Domain: Fly Fishing
+Description: Creating artificial flies to attract fish
+Difficulty: 5/10
+Suggested format: article
+
+Target duration: ~7 minutes (~1050 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Fly Tying: The Art of Crafting Fishing Lures
+
+## Introduction to Fly Tying
+
+Fly tying is a fascinating craft that bridges the worlds of art, engineering, and fishing. At its core, it's the process of creating artificial flies used to attract and catch fish, particularly in fly fishing. Unlike traditional fishing lures, these intricate creations are hand-crafted to mimic the insects, small creatures, and prey that fish naturally feed on.
+
+## The Essential Components
+
+### Materials You'll Need
+- **Hook**: The foundation of every fly
+- **Thread**: Typically strong, thin thread for binding materials
+- **Feathers**: Often from game birds like pheasant or chicken
+- **Fur and Hair**: Used for body and movement (deer hair, rabbit fur)
+- **Synthetic Materials**: Modern alternatives to natural materials
+- **Specialized Tools**: Vise, bobbin, scissors, hackle pliers
+
+## Basic Techniques
+
+### 1. Mounting the Hook
+- Secure the hook in a fly-tying vise
+- Ensure it's held firmly and at a comfortable working angle
+- Apply a base layer of thread to create a smooth foundation
+
+### 2. Body Construction
+There are several key approaches to building a fly's body:
+- **Dubbed Body**: Twisting fur or synthetic fibers around the thread
+- **Wrapped Body**: Using materials like tinsel or wire
+- **Feather Wrapping**: Creating volume and texture with hackle feathers
+
+## Types of Flies
+
+Different fishing scenarios require different fly designs:
+
+| Fly Type | Purpose | Key Characteristics |
+|----------|---------|---------------------|
+| Dry Flies | Float on water surface | Lightweight, often with hackle to keep them buoyant |
+| Wet Flies | Sink below water | Darker colors, more dense materials |
+| Nymphs | Imitate underwater insect larvae | Weighted, more realistic underwater profile |
+| Streamers | Mimic small fish or larger prey | Longer, more mobile materials |
+
+## Pro Tips for Beginners
+- Start with simple patterns
+- Practice consistent thread tension
+- Observe real insects for detailed inspiration
+- Don't get discouraged - skill comes with practice
+
+## Common Mistakes to Avoid
+- Overcrowding the hook
+- Using too much material
+- Inconsistent thread wrapping
+- Neglecting proportions
+
+### Example Fly: The Classic Woolly Bugger
+A versatile streamer that's excellent for beginners:
+1. Black marabou tail
+2. Chenille body
+3. Palmered hackle
+4. Weighted hook for depth
+
+## Tools of the Trade
+Invest in quality tools that will last:
+- Rotary vise ($50-$200)
+- Quality bobbin
+- Sharp, precision scissors
+- Hackle pliers
+- Thread in various colors and strengths
+
+## Conclusion
+Fly tying is more than just making fishing lures - it's an art form that connects you deeply with the natural world and the fishing experience.
+
+### Key Takeaways
+1. Fly tying requires precision and creativity
+2. Understanding fish prey is crucial to effective fly design
+3. Practice and observation improve your skills
+4. Different fishing environments need different fly types
+5. Quality tools make a significant difference in results",
+
+  "format": "article",
+  "image_urls": [
+    "https://example.com/fly-tying-vise.jpg",
+    "https://example.com/woolly-bugger-fly.jpg",
+    "https://example.com/fly-tying-materials.jpg"
+  ],
+  "key_concepts": [
+    "Hook mounting",
+    "Material selection",
+    "Fly construction techniques",
+    "Types of flies",
+    "Basic tools"
+  ]
+}

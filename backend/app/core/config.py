@@ -16,8 +16,9 @@ class Settings(BaseSettings):
     # AWS Bedrock
     aws_access_key_id: str = ""
     aws_secret_access_key: str = ""
+    aws_session_token: str = ""
     aws_default_region: str = "us-west-2"
-    bedrock_model_id: str = "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    bedrock_model_id: str = "us.anthropic.claude-3-5-haiku-20241022-v1:0"
 
     # Neo4j
     neo4j_uri: str = "neo4j+s://localhost:7687"

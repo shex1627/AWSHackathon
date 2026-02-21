@@ -19,9 +19,12 @@ aiohttp==3.*
 
 # YouTube
 google-api-python-client==2.*
+youtube-transcript-api>=1.2.4
+yt-dlp>=2024.1.0
 
 # Observability
 ddtrace==2.*
+datadog==0.*
 
 # Audio storage
 python-multipart==0.*

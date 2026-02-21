@@ -1,0 +1,151 @@
+AGENT: DiscoveryAgent
+TIMESTAMP: 20260221T002115_055933
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Learning interest: "instant coffee"
+
+Relevant YouTube videos found (use these as resource references):
+- The best way to make instant coffee taste good (Noah Stern ☕️) — 0:20
+- Easily the best way to make instant coffee (Noah Stern ☕️) — 0:26
+- How To Make Instant Coffee That Tastes GOOD! | SoftPourn (Dan McLaughlin) — 0:29
+- How to make instant coffee #coffee (Ethan Rode) — 1:01
+- How to make iced coffee using the Nescafe Clasico instant coffee. (Whitney Hershey) — 0:33
+
+Generate the concept subgraph as specified. Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "concepts": [
+    {
+      "name": "Instant Coffee Basics",
+      "description": "Fundamental understanding of instant coffee production and preparation",
+      "difficulty": 2,
+      "domain": "Coffee Science",
+      "domain_color": "#6F4E37"
+    },
+    {
+      "name": "Instant Coffee Manufacturing",
+      "description": "Process of transforming coffee beans into soluble powder",
+      "difficulty": 5,
+      "domain": "Food Processing",
+      "domain_color": "#8B4513"
+    },
+    {
+      "name": "Brewing Techniques",
+      "description": "Methods to optimize instant coffee taste and quality",
+      "difficulty": 3,
+      "domain": "Culinary Arts",
+      "domain_color": "#5D4037"
+    },
+    {
+      "name": "Water Temperature",
+      "description": "Critical factor in extracting optimal flavor from instant coffee",
+      "difficulty": 4,
+      "domain": "Coffee Science",
+      "domain_color": "#6F4E37"
+    },
+    {
+      "name": "Coffee Additives",
+      "description": "Ingredients to enhance instant coffee flavor and texture",
+      "difficulty": 3,
+      "domain": "Culinary Arts",
+      "domain_color": "#5D4037"
+    },
+    {
+      "name": "Iced Coffee Preparation",
+      "description": "Techniques for creating cold instant coffee beverages",
+      "difficulty": 2,
+      "domain": "Beverage Crafting",
+      "domain_color": "#4E3B31"
+    },
+    {
+      "name": "Instant Coffee Varieties",
+      "description": "Different types and brands of instant coffee products",
+      "difficulty": 3,
+      "domain": "Coffee Science",
+      "domain_color": "#6F4E37"
+    },
+    {
+      "name": "Dehydration Techniques",
+      "description": "Methods used to convert liquid coffee into powder form",
+      "difficulty": 6,
+      "domain": "Food Processing",
+      "domain_color": "#8B4513"
+    },
+    {
+      "name": "Flavor Extraction",
+      "description": "Chemical process of preserving coffee's taste during instant production",
+      "difficulty": 7,
+      "domain": "Food Science",
+      "domain_color": "#5D4037"
+    },
+    {
+      "name": "Coffee Solubility",
+      "description": "Understanding how instant coffee dissolves in different liquids",
+      "difficulty": 5,
+      "domain": "Chemistry",
+      "domain_color": "#3E2723"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Instant Coffee Basics",
+      "target": "Brewing Techniques",
+      "type": "PREREQUISITE",
+      "strength": 0.8
+    },
+    {
+      "source": "Water Temperature",
+      "target": "Brewing Techniques",
+      "type": "RELATED_TO",
+      "strength": 0.9
+    },
+    {
+      "source": "Instant Coffee Manufacturing",
+      "target": "Dehydration Techniques",
+      "type": "PREREQUISITE",
+      "strength": 0.7
+    },
+    {
+      "source": "Flavor Extraction",
+      "target": "Coffee Solubility",
+      "type": "RELATED_TO",
+      "strength": 0.6
+    },
+    {
+      "source": "Instant Coffee Varieties",
+      "target": "Iced Coffee Preparation",
+      "type": "BRIDGES",
+      "strength": 0.5
+    }
+  ],
+  "resources": [
+    {
+      "title": "The best way to make instant coffee taste good",
+      "type": "video",
+      "url": "https://youtube.com/watch?v=example1",
+      "duration_minutes": 20,
+      "concept_name": "Brewing Techniques",
+      "image_url": null
+    },
+    {
+      "title": "How to make iced coffee using Nescafe Clasico",
+      "type": "video",
+      "url": "https://youtube.com/watch?v=example2",
+      "duration_minutes": 33,
+      "concept_name": "Iced Coffee Preparation",
+      "image_url": null
+    },
+    {
+      "title": "Instant Coffee Flavor Optimization",
+      "type": "tutorial",
+      "url": "https://example.com/instant-coffee-tutorial",
+      "duration_minutes": 15,
+      "concept_name": "Coffee Additives",
+      "image_url": null
+    }
+  ]
+}

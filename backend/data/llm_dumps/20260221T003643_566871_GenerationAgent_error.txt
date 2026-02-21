@@ -1,0 +1,103 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003643_566871
+STATUS: error
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Fly Selection**
+Domain: Fly Fishing
+Description: Choosing the right fly based on local insects and fish behavior
+Difficulty: 5/10
+Suggested format: article
+
+Target duration: ~7 minutes (~1050 words)
+
+Respond with ONLY the JSON object.
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Fly Selection: The Art of Matching the Hatch
+
+## Understanding the Basics of Fly Selection
+
+Fly fishing is as much about strategy as it is about technique, and at the heart of that strategy lies the critical skill of fly selection. Just like a chess player anticipates their opponent's moves, a successful fly fisher must think like the fish and understand the local ecosystem.
+
+### The Principle of Matching the Hatch
+
+When we talk about 'matching the hatch', we're referring to selecting a fly that closely resembles the insects currently active in the water. Fish are opportunistic feeders with keen vision, and they're most likely to strike when a fly looks like a natural part of their environment.
+
+#### Types of Aquatic Insects to Consider
+- **Mayflies**: Delicate, sail-like wings
+- **Caddisflies**: Moth-like appearance
+- **Stoneflies**: Large, robust body
+- **Midges**: Tiny, often overlooked insects
+
+### Key Factors in Fly Selection
+
+1. **Time of Day**
+   - Morning: Typically smaller, emerging insects
+   - Midday: Larger, more active insect populations
+   - Evening: Spinner falls and larger prey insects
+
+2. **Seasonal Variations**
+   - Spring: Smaller nymphs and emerging insects
+   - Summer: Diverse insect activity, larger dry flies
+   - Fall: Larger terrestrial imitations
+   - Winter: Minimal insect activity, focus on subsurface patterns
+
+### Reading the Water and Fish Behavior
+
+Understanding the water's characteristics helps predict fish feeding patterns:
+- **Riffles**: Fast, broken water - fish feed aggressively
+- **Pools**: Slower water - more selective feeding
+- **Undercut Banks**: Larger predatory fish hiding spots
+
+### Practical Fly Selection Strategy
+
+```
+IF water_temp < 50°F THEN
+    Use smaller, slower-moving nymph patterns
+ELSE IF active_insect_hatch THEN
+    Match size, color, and profile of local insects
+ELSE
+    Use attractor patterns
+END IF
+```
+
+### Pro Tips for Successful Fly Selection
+- Carry a diverse fly box with multiple sizes and patterns
+- Observe the water and local insect activity before casting
+- Don't be afraid to experiment and change flies frequently
+- Use a seine net to collect and identify local aquatic insects
+
+### Common Mistakes to Avoid
+- Using flies that are too large or too small
+- Ignoring local insect populations
+- Fishing with the same fly all day
+- Not adapting to changing conditions
+
+## Key Takeaways
+1. Successful fly selection requires understanding local insect ecosystems
+2. Match fly size, color, and profile to current water conditions
+3. Observe and adapt your fly choice throughout the day
+4. Carry a diverse selection of flies
+5. Practice reading water and understanding fish behavior",
+
+  "format": "article",
+  "image_urls": [
+    "https://example.com/fly-selection-insects.jpg",
+    "https://example.com/fly-fishing-water-types.jpg"
+  ],
+  "key_concepts": [
+    "Matching the Hatch",
+    "Insect Types",
+    "Water Conditions",
+    "Seasonal Variations",
+    "Fly Selection Strategy"
+  ]
+}
+========================================================================
+PARSE ERROR:
+========================================================================
+Expecting value: line 1 column 1 (char 0)

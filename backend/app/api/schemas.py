@@ -15,18 +15,35 @@ class InterestCreate(BaseModel):
     clarification: str | None = None
 
 
-class DiscoveryStatus(BaseModel):
-    status: str  # "discovering", "clarifying", "complete"
-    concepts_found: int = 0
-    connections: int = 0
-    message: str | None = None
-    clarification_options: list[ClarificationOption] | None = None
+class DiscoveredConcept(BaseModel):
+    id: str
+    name: str
+    domain: str
+    domain_color: str
+    difficulty: int = 5
+    description: str = ""
+
+
+class DiscoveredEdge(BaseModel):
+    source: str
+    target: str
+    type: str = "RELATED_TO"
 
 
 class ClarificationOption(BaseModel):
     key: str
     label: str
     description: str
+
+
+class DiscoveryStatus(BaseModel):
+    status: str  # "discovering", "clarifying", "complete"
+    concepts_found: int = 0
+    connections: int = 0
+    message: str | None = None
+    clarification_options: list[ClarificationOption] | None = None
+    concepts: list[DiscoveredConcept] = []
+    edges: list[DiscoveredEdge] = []
 
 
 class DomainSummary(BaseModel):
@@ -132,7 +149,7 @@ class FrontierConcept(BaseModel):
 
 class AudioRequest(BaseModel):
     concept_id: str
-    content_md: str
+    content_md: str | None = None
 
 
 class AudioResponse(BaseModel):
@@ -202,5 +219,4 @@ class RecommendationResponse(BaseModel):
 
 
 # Rebuild forward refs for models with forward references
-DiscoveryStatus.model_rebuild()
 NeighborhoodResponse.model_rebuild()

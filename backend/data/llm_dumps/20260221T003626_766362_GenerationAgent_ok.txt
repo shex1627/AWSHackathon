@@ -1,0 +1,91 @@
+AGENT: GenerationAgent
+TIMESTAMP: 20260221T003626_766362
+STATUS: ok
+========================================================================
+PROMPT:
+========================================================================
+Generate a lesson for the concept: **Fly Casting Technique**
+Domain: Fly Fishing
+Description: Fundamental skill of accurately casting a fly fishing line
+Difficulty: 3/10
+Suggested format: article
+
+Target duration: ~5 minutes (~750 words)
+
+Respond with ONLY the JSON object.
+
+Your previous response could not be parsed. Error: Expecting ',' delimiter: line 31 column 26 (char 1495)
+Please respond with ONLY valid JSON containing these keys: ['content_md', 'format', 'image_urls', 'key_concepts']
+========================================================================
+RAW LLM OUTPUT:
+========================================================================
+{
+  "content_md": "# Mastering Fly Casting Technique: The Art of Precision
+
+## Introduction to Fly Casting
+Fly casting is the fundamental skill that transforms fly fishing from simple fishing to an elegant art form. Unlike traditional fishing where the weight of the lure pulls the line, in fly fishing, the weight of the line itself carries the lightweight fly to its destination.
+
+## The Basic Mechanics
+Fly casting involves two primary motions:
+1. **Back Cast**: Bringing the rod tip backward, loading it with energy
+2. **Forward Cast**: Smoothly propelling the line forward to deliver the fly
+
+### Key Components of a Perfect Cast
+- **Rod Positioning**: Keep the rod between 10 and 2 o'clock positions (like a clock face)
+- **Smooth Acceleration**: Gradually increase speed during the cast
+- **Tight Loop**: Create a narrow, efficient line path for maximum accuracy
+
+## Common Techniques
+### The Basic Overhead Cast
+1. Start with the line on the water
+2. Lift the rod tip smoothly to create the back cast
+3. Pause briefly at the back position to let the line straighten
+4. Smoothly accelerate forward
+5. Stop the rod abruptly to release the line
+
+### Precision Casting Tips
+- **Wrist Control**: Use your wrist for fine adjustments, not primary power
+- **Timing is Critical**: The pause between back and forward cast is crucial
+- **Practice Smooth Acceleration**: Think of cracking a whip, not a jerky motion
+
+## Practice Drills
+- **Line Control Drill**: Practice casting in your backyard with a target
+- **Accuracy Exercise**: Try to land a fly on a paper plate from 30 feet away
+- **Distance Challenge**: Gradually increase your casting distance
+
+## Pro Tips
+- Wind can dramatically affect your cast
+- Different flies require slightly different casting techniques
+- Practice makes perfect - muscle memory is key
+
+## Common Mistakes to Avoid
+- **Overpowering the Cast**: More force doesn't mean more distance
+- **Rigid Movements**: Casting should be fluid and relaxed
+- **Ignoring Wind Direction**: Always consider wind when casting
+
+## Recommended Equipment for Learning
+- 9-foot medium-action fly rod
+- Weight-forward floating line
+- Practice leader
+- Casting targets
+
+## Key Takeaways
+1. Fly casting is a smooth, controlled motion
+2. The line's energy is transferred through proper rod movement
+3. Practice and muscle memory are essential for improvement
+4. Timing and acceleration are more important than pure strength
+5. Adaptability to different conditions is crucial",
+
+  "format": "article",
+  "image_urls": [
+    "https://example.com/fly-casting-overhead-technique.jpg",
+    "https://example.com/fly-fishing-rod-positions.jpg"
+  ],
+  "key_concepts": [
+    "Back Cast", 
+    "Forward Cast", 
+    "Line Control", 
+    "Rod Positioning", 
+    "Casting Mechanics"
+  ]
+}
