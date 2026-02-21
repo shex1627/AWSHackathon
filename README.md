@@ -38,12 +38,17 @@ Streamlit Demo UI  →  Backend (FastAPI)  →  Neo4j (Knowledge Graph)
 cd backend
 pip install -r requirements.txt
 
+# Set up credentials in .env
+cp .env.example .env  # then fill in your keys
+
 # API server
 uvicorn main:app --reload --port 8000
 
 # Demo UI
 streamlit run streamlit_demo.py
 ```
+
+Requires AWS Bedrock, Neo4j Aura, and MiniMax API credentials to run.
 
 ## Team
 
