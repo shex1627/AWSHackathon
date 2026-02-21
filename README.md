@@ -13,19 +13,19 @@ An AI-powered micro-learning platform that turns any topic of interest into a pe
 ## Architecture
 
 ```
-Frontend (Next.js + React)  →  Backend (FastAPI)  →  Neo4j (Knowledge Graph)
-                                    ↓
-                              5 AI Agents (Bedrock Claude)
-                              - Discovery: finds concepts + resources
-                              - Generation: creates lessons
-                              - Quiz: generates assessments
-                              - Audio: text-to-speech (MiniMax)
-                              - Recommendation: what to learn next
+Streamlit Demo UI  →  Backend (FastAPI)  →  Neo4j (Knowledge Graph)
+                            ↓
+                      5 AI Agents (Bedrock Claude)
+                      - Discovery: finds concepts + resources
+                      - Generation: creates lessons
+                      - Quiz: generates assessments
+                      - Audio: text-to-speech (MiniMax)
+                      - Recommendation: what to learn next
 ```
 
 ## Tech Stack
 
-- **Frontend**: Next.js 16, React 19, Zustand, react-force-graph-2d, Tailwind CSS
+- **Frontend**: Streamlit
 - **Backend**: FastAPI, Pydantic, boto3 (AWS Bedrock)
 - **Database**: Neo4j Aura (graph DB)
 - **AI**: Claude Sonnet via AWS Bedrock
@@ -35,18 +35,15 @@ Frontend (Next.js + React)  →  Backend (FastAPI)  →  Neo4j (Knowledge Graph)
 ## Quick Start
 
 ```bash
-# Backend
 cd backend
 pip install -r requirements.txt
+
+# API server
 uvicorn main:app --reload --port 8000
 
-# Frontend
-cd frontend
-npm install
-npm run dev
+# Demo UI
+streamlit run streamlit_demo.py
 ```
-
-The app runs fully with mock data — no credentials needed for local dev.
 
 ## Team
 
